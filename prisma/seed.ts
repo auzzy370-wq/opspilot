@@ -75,56 +75,120 @@ async function createOrg(name: string, slug: string) {
   });
 }
 
-async function seedTickets(organizationId: string, agents: string[], count: number, now: Date) {
+function startOfUtcDay(d: Date) {
+  return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+}
+
+// Days-ago weights: steady volume with a mild weekend dip. Index 0 = today.
+const DAY_WEIGHTS = [0.8, 1.1, 1.2, 1.2, 1.0, 0.6, 0.5, 1.1, 1.2, 1.2, 1.1, 1.0, 0.6, 0.5];
+
+// Allocate `count` tickets across the 14 days proportionally to the weights
+// (largest-remainder method), then shuffle so statuses don't cluster by day.
+function shuffledDays(count: number) {
+  const total = DAY_WEIGHTS.reduce((a, b) => a + b, 0);
+  const exact = DAY_WEIGHTS.map((w) => (w / total) * count);
+  const alloc = exact.map(Math.floor);
+  let left = count - alloc.reduce((a, b) => a + b, 0);
+  const order = exact.map((e, i) => [e - Math.floor(e), i] as const).sort((a, b) => b[0] - a[0]);
+  for (let k = 0; left > 0; k++, left--) alloc[order[k % order.length][1]]++;
+  const days = alloc.flatMap((n, i) => Array<number>(n).fill(i));
+  for (let i = days.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [days[i], days[j]] = [days[j], days[i]];
+  }
+  return days;
+}
+
+// Completion time as a fraction of the SLA window: ~90% on time (some of them
+// comfortably early), ~10% late.
+function pickRatio() {
+  const r = rand();
+  if (r < 0.9) return 0.08 + rand() * 0.82;
+  return 1.05 + rand() * 0.6;
+}
+
+// Templates the triage engine rates LOW or MEDIUM.
+const CALM_SAMPLES = SAMPLES.filter((s) =>
+  ["Invoice shows wrong company name", "Dashboard loads very slowly", "Enable SSO for our team", "Feature request: CSV export", "Suggestion for mobile app", "Question about data retention", "Onboarding call scheduling", "Refund for unused seats"].includes(s.subject),
+);
+
+async function seedTickets(organizationId: string, agents: string[], count: number, now: Date, maxOpenBreaches = 2) {
+  const days = shuffledDays(count);
+  let openBreaches = 0;
   const triage = new RulesTriageProvider();
   for (let i = 0; i < count; i++) {
-    const sample = SAMPLES[i % SAMPLES.length];
+    // Recent days draw from the calmer templates (questions, feature requests,
+    // billing corrections) so the open backlog is mostly low/medium priority
+    // and isn't full of urgent outages that would already be past SLA.
+    const pool = days[i] <= 3 ? CALM_SAMPLES : SAMPLES;
+    const sample = pool[i % pool.length];
     const [customerName, customerEmail] = pick(CUSTOMERS);
     const tri = await triage.triage({ subject: sample.subject, body: sample.body });
-    const priority: Priority = rand() < 0.7 ? tri.priority : pick<Priority>(["LOW", "MEDIUM", "HIGH", "URGENT"]);
+    const priority: Priority = tri.priority;
     const resWindowH = DEFAULT_SLA_TARGETS[priority].resolutionMinutes / 60;
     const frWindowMin = DEFAULT_SLA_TARGETS[priority].firstResponseMinutes;
 
-    // Decide the outcome first, then place the ticket in time so the SLA
-    // states look like a healthy team with a few misses.
-    const roll = rand();
+    // Place each ticket on a day in the last 14 days with a roughly steady
+    // daily volume, then derive a realistic outcome from its age: older
+    // tickets are almost all resolved, recent ones are a mix. Only a few
+    // low/medium tickets are left open long enough to breach, so the backlog
+    // looks like a healthy team with a handful of misses.
+    const day = days[i];
+    const dayStart = startOfUtcDay(now) - day * 86_400_000;
+    const dayEnd = Math.min(dayStart + 86_400_000, now.getTime());
+    let createdMs = dayStart + rand() * (dayEnd - dayStart);
+    // A few hours on the clock for anything created moments ago.
+    if (now.getTime() - createdMs < 20 * 60_000) createdMs = now.getTime() - (20 + rand() * 40) * 60_000;
+    const createdAt = new Date(createdMs);
+    const ageHours = (now.getTime() - createdAt.getTime()) / 3_600_000;
+
+    // Decide from how far the ticket is through its own resolution window.
+    // Recent work is still open; older tickets are resolved. A couple of
+    // low/medium tickets are deliberately left open past their deadline so the
+    // dashboard shows real breaches.
+    const progress = ageHours / resWindowH;
     let status: TicketStatus;
-    if (roll < 0.62) status = "RESOLVED";
-    else if (roll < 0.7) status = "CLOSED";
-    else if (roll < 0.85) status = "PENDING";
-    else status = "OPEN";
+    if (progress < 1.0) {
+      status = rand() < 0.6 ? "OPEN" : "PENDING";
+    } else if (
+      openBreaches < maxOpenBreaches &&
+      (priority === "LOW" || priority === "MEDIUM") &&
+      progress < 3 &&
+      rand() < 0.5
+    ) {
+      status = rand() < 0.5 ? "OPEN" : "PENDING";
+      openBreaches++;
+    } else {
+      status = rand() < 0.85 ? "RESOLVED" : "CLOSED";
+    }
     const closed = status === "RESOLVED" || status === "CLOSED";
 
-    let ageHours: number;
-    if (closed) ageHours = resWindowH * (0.5 + rand() * 2) + 24 + rand() * 12 * 24;
-    else if (status === "PENDING") ageHours = resWindowH * (0.3 + rand() * 1.0); // often waiting on the customer
-    else {
-      // Recent relative to the SLA window; low-priority tickets are allowed to
-      // be a few days old so today's volume doesn't spike unrealistically.
-      ageHours = priority === "LOW" || priority === "MEDIUM" ? rand() * 4 * 24 : resWindowH * (0.1 + rand() * 0.95);
-    }
-    ageHours = Math.min(ageHours, 14 * 24 - 1);
-    const createdAt = new Date(now.getTime() - ageHours * 3_600_000);
-    const due = computeDueDates(createdAt, DEFAULT_SLA_TARGETS[priority]);
-
-    // First response: ~85% within target.
-    let firstRespondedAt: Date | null = null;
-    const hasReply = closed || status === "PENDING" || rand() < 0.7;
-    if (hasReply) {
-      const late = rand() < 0.15;
-      const responseMinutes = late ? frWindowMin * (1.05 + rand() * 0.8) : frWindowMin * (0.05 + rand() * 0.8);
-      firstRespondedAt = new Date(createdAt.getTime() + responseMinutes * 60_000);
-      if (firstRespondedAt > now) firstRespondedAt = null;
-    }
+    const frRatio = pickRatio();   // first-response time as a fraction of its SLA window
+    const resRatio = pickRatio();  // resolution time as a fraction of its SLA window
 
     let resolvedAt: Date | null = null;
     if (closed) {
-      const late = rand() < 0.12;
-      const resHours = late ? resWindowH * (1.05 + rand() * 0.5) : resWindowH * (0.1 + rand() * 0.85);
-      resolvedAt = new Date(createdAt.getTime() + resHours * 3_600_000);
-      if (resolvedAt > now) resolvedAt = new Date(now.getTime() - 20 * 60_000);
-      if (firstRespondedAt && resolvedAt < firstRespondedAt) firstRespondedAt = new Date(createdAt.getTime() + 3 * 60_000);
+      const resMs = resRatio * resWindowH * 3_600_000;
+      resolvedAt = new Date(Math.min(createdMs + resMs, now.getTime() - 10 * 60_000));
+      if (resolvedAt.getTime() <= createdMs) resolvedAt = new Date(createdMs + 5 * 60_000);
     }
+
+    // First response: ~90% within target. Open tickets that are still inside
+    // their resolution window get a reply (or are young enough to be waiting
+    // within the first-response target), so only the deliberate breaches show.
+    let firstRespondedAt: Date | null = null;
+    const ageMin = ageHours * 60;
+    const waitingOk = !closed && !firstRespondedAt && ageMin < frWindowMin * 0.7;
+    const noReply = waitingOk || (!closed && progress >= 0.9 && frRatio > 1 && rand() < 0.5);
+    if (!noReply) {
+      let frMs = (closed || progress < 0.9 ? Math.min(frRatio, 0.85) : frRatio) * frWindowMin * 60_000;
+      const limit = (resolvedAt ? resolvedAt.getTime() : now.getTime()) - createdMs;
+      if (frMs > limit) frMs = limit * 0.8;
+      firstRespondedAt = new Date(createdMs + frMs);
+    }
+    if (closed && !firstRespondedAt) firstRespondedAt = new Date(createdMs + 60_000);
+
+    const due = computeDueDates(createdAt, DEFAULT_SLA_TARGETS[priority]);
 
     const sla = evaluateTicketSla({ createdAt, status, ...due, firstRespondedAt, resolvedAt }, now);
     const assigneeId = rand() < 0.75 ? pick(agents) : null;
@@ -203,7 +267,7 @@ async function main() {
   });
 
   await seedTickets(acme.id, [agent.id, leo.id, admin.id], 60, now);
-  await seedTickets(globex.id, [owner.id], 8, now);
+  await seedTickets(globex.id, [owner.id], 8, now, 1);
 
   console.log("Seeded demo data.");
   console.log(`  Acme Support: 60 tickets · Globex Operations: 8 tickets`);
