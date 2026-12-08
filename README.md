@@ -8,19 +8,9 @@ background worker triages each ticket (category, priority, suggested reply),
 SLA clocks are tracked automatically, and managers get an operations KPI
 dashboard.
 
-**Live demo (static, read-only):** https://auzzy370-wq.github.io/opspilot/
-
-## Screenshots
-
-![Operations dashboard](docs/screenshots/dashboard.png)
-
-| Ticket detail with AI triage and SLA | Ticket queue |
-|---|---|
-| ![Ticket detail](docs/screenshots/ticket-detail.png) | ![Tickets](docs/screenshots/tickets.png) |
-
-| Settings: team, SLA policies, API keys | Sign in |
-|---|---|
-| ![Settings](docs/screenshots/settings.png) | ![Login](docs/screenshots/login.png) |
+**Static demo (read-only):** [`demo/`](demo/) in this repo. It is set up to publish to
+GitHub Pages at https://auzzy370-wq.github.io/opspilot/ once Pages is turned on
+for the repo (Settings → Pages → Source: GitHub Actions).
 
 ## Features
 
@@ -136,8 +126,9 @@ They reset the data, so use a test database.
 The `demo/` folder is a read-only static version of the dashboard, ticket list
 and ticket detail built from a snapshot of the seeded database
 (`demo/export-data.ts`), plus an interactive "Try AI triage" page that runs the
-same keyword rules engine in the browser. It is published to GitHub Pages by
-`.github/workflows/pages.yml`.
+same keyword rules engine in the browser. `.github/workflows/pages.yml`
+publishes it to GitHub Pages once Pages is enabled for the repository. To run it
+locally: `npx serve demo` (or `python -m http.server -d demo 8080`).
 
 ## Documentation
 
