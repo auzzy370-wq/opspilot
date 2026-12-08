@@ -1,0 +1,2450 @@
+{
+ "exportedAt": "2026-12-08T22:43:56.435Z",
+ "organization": "Acme Support",
+ "kpis": {
+  "summary": {
+   "rangeDays": 14,
+   "created": 60,
+   "resolved": 34,
+   "open": 26,
+   "slaCompliance": 0.8764044943820225,
+   "slaBreachedOpen": 12,
+   "slaAtRiskOpen": 0,
+   "medianFirstResponseMinutes": 93.1,
+   "medianResolutionHours": 11.8
+  },
+  "dailyVolume": [
+   {
+    "date": "2026-11-25",
+    "created": 3,
+    "resolved": 2
+   },
+   {
+    "date": "2026-11-26",
+    "created": 1,
+    "resolved": 4
+   },
+   {
+    "date": "2026-11-27",
+    "created": 3,
+    "resolved": 2
+   },
+   {
+    "date": "2026-11-28",
+    "created": 2,
+    "resolved": 4
+   },
+   {
+    "date": "2026-11-29",
+    "created": 3,
+    "resolved": 2
+   },
+   {
+    "date": "2026-11-30",
+    "created": 1,
+    "resolved": 2
+   },
+   {
+    "date": "2026-12-01",
+    "created": 5,
+    "resolved": 6
+   },
+   {
+    "date": "2026-12-02",
+    "created": 1,
+    "resolved": 1
+   },
+   {
+    "date": "2026-12-03",
+    "created": 1,
+    "resolved": 1
+   },
+   {
+    "date": "2026-12-04",
+    "created": 2,
+    "resolved": 2
+   },
+   {
+    "date": "2026-12-05",
+    "created": 6,
+    "resolved": 5
+   },
+   {
+    "date": "2026-12-06",
+    "created": 6,
+    "resolved": 2
+   },
+   {
+    "date": "2026-12-07",
+    "created": 3,
+    "resolved": 1
+   },
+   {
+    "date": "2026-12-08",
+    "created": 18,
+    "resolved": 0
+   }
+  ],
+  "byCategory": [
+   {
+    "label": "BILLING",
+    "count": 15
+   },
+   {
+    "label": "TECHNICAL",
+    "count": 15
+   },
+   {
+    "label": "ACCOUNT",
+    "count": 10
+   },
+   {
+    "label": "FEATURE_REQUEST",
+    "count": 10
+   },
+   {
+    "label": "OTHER",
+    "count": 10
+   }
+  ],
+  "byPriority": [
+   {
+    "label": "MEDIUM",
+    "count": 9
+   },
+   {
+    "label": "HIGH",
+    "count": 7
+   },
+   {
+    "label": "URGENT",
+    "count": 5
+   },
+   {
+    "label": "LOW",
+    "count": 5
+   }
+  ],
+  "byStatus": [
+   {
+    "label": "RESOLVED",
+    "count": 34
+   },
+   {
+    "label": "OPEN",
+    "count": 18
+   },
+   {
+    "label": "PENDING",
+    "count": 8
+   }
+  ]
+ },
+ "tickets": [
+  {
+   "id": "cmxfad3ql001i9ovs707ovsix",
+   "number": 1006,
+   "subject": "Can't log in after password reset",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "OPEN",
+   "priority": "URGENT",
+   "category": "ACCOUNT",
+   "source": "MANUAL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-08T21:48:28.844Z",
+   "firstResponseDueAt": "2026-12-08T22:03:28.844Z",
+   "resolutionDueAt": "2026-12-09T01:48:28.844Z",
+   "firstRespondedAt": "2026-12-08T22:08:33.364Z",
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "I reset my password but I'm still locked out.",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "I reset my password but I'm still locked out. The reset email link says expired.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-08T21:48:28.844Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T22:08:33.364Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rp005c9ovs6mpug611",
+   "number": 1030,
+   "subject": "Can't log in after password reset",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "OPEN",
+   "priority": "URGENT",
+   "category": "ACCOUNT",
+   "source": "WEBHOOK",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-08T20:45:33.894Z",
+   "firstResponseDueAt": "2026-12-08T21:00:33.894Z",
+   "resolutionDueAt": "2026-12-09T00:45:33.894Z",
+   "firstRespondedAt": "2026-12-08T20:56:21.359Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "I reset my password but I'm still locked out.",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "I reset my password but I'm still locked out. The reset email link says expired.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-08T20:45:33.894Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T20:56:21.359Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3t1009u9ovsdit9y7uc",
+   "number": 1058,
+   "subject": "Question about data retention",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "OPEN",
+   "priority": "LOW",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-08T20:41:23.555Z",
+   "firstResponseDueAt": "2026-12-09T04:41:23.555Z",
+   "resolutionDueAt": "2026-12-11T20:41:23.555Z",
+   "firstRespondedAt": null,
+   "resolvedAt": null,
+   "firstResponseSla": "ON_TRACK",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "How long do you keep deleted tickets?",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How long do you keep deleted tickets? We need this for our compliance review.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-08T20:41:23.555Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3ro00569ovsuhzdzrfp",
+   "number": 1029,
+   "subject": "Webhook deliveries failing",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "PENDING",
+   "priority": "URGENT",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-08T20:17:41.537Z",
+   "firstResponseDueAt": "2026-12-08T20:32:41.537Z",
+   "resolutionDueAt": "2026-12-09T00:17:41.537Z",
+   "firstRespondedAt": "2026-12-08T20:26:27.439Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "We stopped receiving webhook events this morning.",
+   "aiSuggestedReply": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.75,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We stopped receiving webhook events this morning. Our endpoint logs show nothing arrived.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-12-08T20:17:41.537Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T20:26:27.439Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3s5006r9ovsu5w0ondz",
+   "number": 1039,
+   "subject": "Production API is down",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "PENDING",
+   "priority": "HIGH",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-08T19:55:51.432Z",
+   "firstResponseDueAt": "2026-12-08T20:55:51.432Z",
+   "resolutionDueAt": "2026-12-09T03:55:51.432Z",
+   "firstRespondedAt": "2026-12-08T20:26:42.878Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "URGENT: our production integration is returning 500 errors on every request since 9am.",
+   "aiSuggestedReply": "Hi Jordan,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "URGENT: our production integration is returning 500 errors on every request since 9am. We are fully blocked.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-08T19:55:51.432Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T20:26:42.878Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r500399ovsjz1256cj",
+   "number": 1017,
+   "subject": "Webhook deliveries failing",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "PENDING",
+   "priority": "URGENT",
+   "category": "TECHNICAL",
+   "source": "MANUAL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-08T19:46:20.269Z",
+   "firstResponseDueAt": "2026-12-08T20:01:20.269Z",
+   "resolutionDueAt": "2026-12-08T23:46:20.269Z",
+   "firstRespondedAt": "2026-12-08T19:57:29.962Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "We stopped receiving webhook events this morning.",
+   "aiSuggestedReply": "Hi Sam,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.75,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We stopped receiving webhook events this morning. Our endpoint logs show nothing arrived.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-12-08T19:46:20.269Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T19:57:29.962Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sa00799ovsw2utioz2",
+   "number": 1042,
+   "subject": "Can't log in after password reset",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "PENDING",
+   "priority": "URGENT",
+   "category": "ACCOUNT",
+   "source": "MANUAL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-08T19:44:45.194Z",
+   "firstResponseDueAt": "2026-12-08T19:59:45.194Z",
+   "resolutionDueAt": "2026-12-08T23:44:45.194Z",
+   "firstRespondedAt": "2026-12-08T19:48:31.767Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "I reset my password but I'm still locked out.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "I reset my password but I'm still locked out. The reset email link says expired.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-08T19:44:45.194Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T19:48:31.767Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sk00899ovs4qpeb4hb",
+   "number": 1048,
+   "subject": "Refund for unused seats",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-08T19:23:27.753Z",
+   "firstResponseDueAt": "2026-12-08T23:23:27.753Z",
+   "resolutionDueAt": "2026-12-09T19:23:27.753Z",
+   "firstRespondedAt": "2026-12-08T21:45:51.989Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "We downgraded from 20 to 10 seats but were billed for 20.",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We downgraded from 20 to 10 seats but were billed for 20. Please refund the difference.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-12-08T19:23:27.753Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T21:45:51.989Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sl008f9ovsectd40bg",
+   "number": 1049,
+   "subject": "Charged twice for my subscription",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "OPEN",
+   "priority": "HIGH",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-08T16:56:46.417Z",
+   "firstResponseDueAt": "2026-12-08T17:56:46.417Z",
+   "resolutionDueAt": "2026-12-09T00:56:46.417Z",
+   "firstRespondedAt": "2026-12-08T17:17:44.866Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "Hi, I was charged twice this month for the Pro plan.",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Hi, I was charged twice this month for the Pro plan. Can you refund the duplicate payment?",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-08T16:56:46.417Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T17:17:44.866Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3q9000o9ovsnxvt72e8",
+   "number": 1001,
+   "subject": "Charged twice for my subscription",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "OPEN",
+   "priority": "HIGH",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-08T16:50:23.163Z",
+   "firstResponseDueAt": "2026-12-08T17:50:23.163Z",
+   "resolutionDueAt": "2026-12-09T00:50:23.163Z",
+   "firstRespondedAt": "2026-12-08T17:06:30.059Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "Hi, I was charged twice this month for the Pro plan.",
+   "aiSuggestedReply": "Hi Lena,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Hi, I was charged twice this month for the Pro plan. Can you refund the duplicate payment?",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-12-08T16:50:23.163Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T17:06:30.059Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rg004f9ovsh4vsgye9",
+   "number": 1024,
+   "subject": "Refund for unused seats",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-08T16:04:37.632Z",
+   "firstResponseDueAt": "2026-12-08T20:04:37.632Z",
+   "resolutionDueAt": "2026-12-09T16:04:37.632Z",
+   "firstRespondedAt": null,
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "We downgraded from 20 to 10 seats but were billed for 20.",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We downgraded from 20 to 10 seats but were billed for 20. Please refund the difference.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-12-08T16:04:37.632Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3ss00939ovszna5jeok",
+   "number": 1053,
+   "subject": "Webhook deliveries failing",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "OPEN",
+   "priority": "HIGH",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-08T16:03:56.853Z",
+   "firstResponseDueAt": "2026-12-08T17:03:56.853Z",
+   "resolutionDueAt": "2026-12-09T00:03:56.853Z",
+   "firstRespondedAt": "2026-12-08T17:11:32.079Z",
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "AT_RISK",
+   "aiSummary": "We stopped receiving webhook events this morning.",
+   "aiSuggestedReply": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.75,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We stopped receiving webhook events this morning. Our endpoint logs show nothing arrived.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-12-08T16:03:56.853Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T17:11:32.079Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sg007x9ovsyubo5v1y",
+   "number": 1046,
+   "subject": "Question about data retention",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "OPEN",
+   "priority": "HIGH",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-08T15:35:52.861Z",
+   "firstResponseDueAt": "2026-12-08T16:35:52.861Z",
+   "resolutionDueAt": "2026-12-08T23:35:52.861Z",
+   "firstRespondedAt": "2026-12-08T17:22:35.089Z",
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "AT_RISK",
+   "aiSummary": "How long do you keep deleted tickets?",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How long do you keep deleted tickets? We need this for our compliance review.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-12-08T15:35:52.861Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T17:22:35.089Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rx00609ovs1fo8qsef",
+   "number": 1034,
+   "subject": "Question about data retention",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "OPEN",
+   "priority": "HIGH",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-08T15:10:47.556Z",
+   "firstResponseDueAt": "2026-12-08T16:10:47.556Z",
+   "resolutionDueAt": "2026-12-08T23:10:47.556Z",
+   "firstRespondedAt": "2026-12-08T16:43:53.945Z",
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "AT_RISK",
+   "aiSummary": "How long do you keep deleted tickets?",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How long do you keep deleted tickets? We need this for our compliance review.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-08T15:10:47.556Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T16:43:53.945Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qy002l9ovs1fr9207r",
+   "number": 1013,
+   "subject": "Charged twice for my subscription",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "PENDING",
+   "priority": "HIGH",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-08T14:39:46.032Z",
+   "firstResponseDueAt": "2026-12-08T15:39:46.032Z",
+   "resolutionDueAt": "2026-12-08T22:39:46.032Z",
+   "firstRespondedAt": "2026-12-08T14:55:59.427Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "Hi, I was charged twice this month for the Pro plan.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Hi, I was charged twice this month for the Pro plan. Can you refund the duplicate payment?",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-08T14:39:46.032Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T14:55:59.427Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rm00509ovs6k80y8zp",
+   "number": 1028,
+   "subject": "Dashboard loads very slowly",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "PENDING",
+   "priority": "MEDIUM",
+   "category": "TECHNICAL",
+   "source": "WEBHOOK",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-08T08:02:32.367Z",
+   "firstResponseDueAt": "2026-12-08T12:02:32.367Z",
+   "resolutionDueAt": "2026-12-09T08:02:32.367Z",
+   "firstRespondedAt": "2026-12-08T10:38:35.253Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "The analytics dashboard takes over a minute to load since yesterday.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "The analytics dashboard takes over a minute to load since yesterday.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-08T08:02:32.367Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T10:38:35.253Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r0002r9ovsx08jjo46",
+   "number": 1014,
+   "subject": "Invoice shows wrong company name",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-08T06:59:54.941Z",
+   "firstResponseDueAt": "2026-12-08T10:59:54.941Z",
+   "resolutionDueAt": "2026-12-09T06:59:54.941Z",
+   "firstRespondedAt": "2026-12-08T08:08:04.583Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "Our latest invoice lists our old company name.",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Our latest invoice lists our old company name. Could you reissue it?",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-08T06:59:54.941Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T08:08:04.583Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qw002f9ovseylwlt2r",
+   "number": 1012,
+   "subject": "Refund for unused seats",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "PENDING",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-08T00:17:00.293Z",
+   "firstResponseDueAt": "2026-12-08T04:17:00.293Z",
+   "resolutionDueAt": "2026-12-09T00:17:00.293Z",
+   "firstRespondedAt": "2026-12-08T03:23:22.347Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "We downgraded from 20 to 10 seats but were billed for 20.",
+   "aiSuggestedReply": "Hi Sam,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We downgraded from 20 to 10 seats but were billed for 20. Please refund the difference.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-12-08T00:17:00.293Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-08T03:23:22.347Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qu002c9ovsso7w3128",
+   "number": 1011,
+   "subject": "Onboarding call scheduling",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "OTHER",
+   "source": "MANUAL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-07T15:23:50.862Z",
+   "firstResponseDueAt": "2026-12-07T19:23:50.862Z",
+   "resolutionDueAt": "2026-12-08T15:23:50.862Z",
+   "firstRespondedAt": null,
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "We'd like to schedule an onboarding session for our new support team next week.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We'd like to schedule an onboarding session for our new support team next week.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-07T15:23:50.862Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3s6006x9ovsqwz3s5tw",
+   "number": 1040,
+   "subject": "Dashboard loads very slowly",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-07T02:58:18.710Z",
+   "firstResponseDueAt": "2026-12-07T06:58:18.710Z",
+   "resolutionDueAt": "2026-12-08T02:58:18.710Z",
+   "firstRespondedAt": "2026-12-07T04:47:45.276Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "The analytics dashboard takes over a minute to load since yesterday.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "The analytics dashboard takes over a minute to load since yesterday.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-07T02:58:18.710Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-07T04:47:45.276Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rr005i9ovs06i2qeyx",
+   "number": 1031,
+   "subject": "Enable SSO for our team",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "OPEN",
+   "priority": "LOW",
+   "category": "ACCOUNT",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-07T00:00:42.613Z",
+   "firstResponseDueAt": "2026-12-07T08:00:42.613Z",
+   "resolutionDueAt": "2026-12-10T00:00:42.613Z",
+   "firstRespondedAt": "2026-12-07T05:20:51.293Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "How do I set up SSO for our organization?",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How do I set up SSO for our organization? We use Okta.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-12-07T00:00:42.613Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-07T05:20:51.293Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sy009r9ovsa9lh7ubd",
+   "number": 1057,
+   "subject": "Suggestion for mobile app",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "OPEN",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-06T21:54:56.698Z",
+   "firstResponseDueAt": "2026-12-07T05:54:56.698Z",
+   "resolutionDueAt": "2026-12-09T21:54:56.698Z",
+   "firstRespondedAt": null,
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+   "aiSuggestedReply": "Hi Tom,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-06T21:54:56.698Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qh00169ovs3lhjbtru",
+   "number": 1004,
+   "subject": "Dashboard loads very slowly",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "TECHNICAL",
+   "source": "WEBHOOK",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-06T18:07:53.603Z",
+   "firstResponseDueAt": "2026-12-06T22:07:53.603Z",
+   "resolutionDueAt": "2026-12-07T18:07:53.603Z",
+   "firstRespondedAt": "2026-12-06T20:14:27.926Z",
+   "resolvedAt": "2026-12-07T09:42:13.400Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "The analytics dashboard takes over a minute to load since yesterday.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "The analytics dashboard takes over a minute to load since yesterday.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-06T18:07:53.603Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-06T20:14:27.926Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3s0006c9ovsviqt6nkx",
+   "number": 1036,
+   "subject": "Refund for unused seats",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-06T14:56:04.594Z",
+   "firstResponseDueAt": "2026-12-06T18:56:04.594Z",
+   "resolutionDueAt": "2026-12-07T14:56:04.594Z",
+   "firstRespondedAt": null,
+   "resolvedAt": null,
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "We downgraded from 20 to 10 seats but were billed for 20.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We downgraded from 20 to 10 seats but were billed for 20. Please refund the difference.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-06T14:56:04.594Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3t400a39ovsxu9104hy",
+   "number": 1060,
+   "subject": "Refund for unused seats",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "OPEN",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-06T07:27:16.298Z",
+   "firstResponseDueAt": "2026-12-06T11:27:16.298Z",
+   "resolutionDueAt": "2026-12-07T07:27:16.298Z",
+   "firstRespondedAt": "2026-12-06T09:32:02.210Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "We downgraded from 20 to 10 seats but were billed for 20.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We downgraded from 20 to 10 seats but were billed for 20. Please refund the difference.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-06T07:27:16.298Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-06T09:32:02.210Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rj004o9ovs28ugqovn",
+   "number": 1026,
+   "subject": "Invoice shows wrong company name",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-06T03:22:09.469Z",
+   "firstResponseDueAt": "2026-12-06T07:22:09.469Z",
+   "resolutionDueAt": "2026-12-07T03:22:09.469Z",
+   "firstRespondedAt": "2026-12-06T08:24:36.638Z",
+   "resolvedAt": "2026-12-06T19:24:14.188Z",
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "MET",
+   "aiSummary": "Our latest invoice lists our old company name.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Our latest invoice lists our old company name. Could you reissue it?",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-06T03:22:09.469Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-06T08:24:36.638Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rz00669ovs5ctj0lwj",
+   "number": 1035,
+   "subject": "Onboarding call scheduling",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "RESOLVED",
+   "priority": "HIGH",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-06T01:50:39.706Z",
+   "firstResponseDueAt": "2026-12-06T02:50:39.706Z",
+   "resolutionDueAt": "2026-12-06T09:50:39.706Z",
+   "firstRespondedAt": "2026-12-06T02:26:44.288Z",
+   "resolvedAt": "2026-12-06T03:26:13.840Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "We'd like to schedule an onboarding session for our new support team next week.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We'd like to schedule an onboarding session for our new support team next week.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-06T01:50:39.706Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-06T02:26:44.288Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qs00269ovsatwn7397",
+   "number": 1010,
+   "subject": "Question about data retention",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "PENDING",
+   "priority": "LOW",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-05T22:45:07.120Z",
+   "firstResponseDueAt": "2026-12-06T06:45:07.120Z",
+   "resolutionDueAt": "2026-12-08T22:45:07.120Z",
+   "firstRespondedAt": "2026-12-06T01:47:39.458Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "ON_TRACK",
+   "aiSummary": "How long do you keep deleted tickets?",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How long do you keep deleted tickets? We need this for our compliance review.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-05T22:45:07.120Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-06T01:47:39.458Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qf00109ovs9aumnln3",
+   "number": 1003,
+   "subject": "Production API is down",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-05T14:45:25.420Z",
+   "firstResponseDueAt": "2026-12-05T15:00:25.420Z",
+   "resolutionDueAt": "2026-12-05T18:45:25.420Z",
+   "firstRespondedAt": "2026-12-05T14:52:32.261Z",
+   "resolvedAt": "2026-12-05T19:18:11.057Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "URGENT: our production integration is returning 500 errors on every request since 9am.",
+   "aiSuggestedReply": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "URGENT: our production integration is returning 500 errors on every request since 9am. We are fully blocked.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-12-05T14:45:25.420Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-05T14:52:32.261Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qm001o9ovs9wu5wmvd",
+   "number": 1007,
+   "subject": "Enable SSO for our team",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "ACCOUNT",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-05T11:20:44.592Z",
+   "firstResponseDueAt": "2026-12-05T11:35:44.592Z",
+   "resolutionDueAt": "2026-12-05T15:20:44.592Z",
+   "firstRespondedAt": "2026-12-05T11:31:21.354Z",
+   "resolvedAt": "2026-12-05T15:07:51.208Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "How do I set up SSO for our organization?",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How do I set up SSO for our organization? We use Okta.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-12-05T11:20:44.592Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-05T11:31:21.354Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sx009l9ovs4z2rz36z",
+   "number": 1056,
+   "subject": "Feature request: CSV export",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "OPEN",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "MANUAL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-05T04:10:18.057Z",
+   "firstResponseDueAt": "2026-12-05T12:10:18.057Z",
+   "resolutionDueAt": "2026-12-08T04:10:18.057Z",
+   "firstRespondedAt": "2026-12-05T06:44:10.750Z",
+   "resolvedAt": null,
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+   "aiSuggestedReply": "Hi Tom,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-05T04:10:18.057Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-05T06:44:10.750Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r6003f9ovswjyjbps8",
+   "number": 1018,
+   "subject": "Can't log in after password reset",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "ACCOUNT",
+   "source": "MANUAL",
+   "assignee": null,
+   "createdAt": "2026-12-05T02:14:49.290Z",
+   "firstResponseDueAt": "2026-12-05T02:29:49.290Z",
+   "resolutionDueAt": "2026-12-05T06:14:49.290Z",
+   "firstRespondedAt": "2026-12-05T02:22:07.166Z",
+   "resolvedAt": "2026-12-05T04:19:11.362Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "I reset my password but I'm still locked out.",
+   "aiSuggestedReply": "Hi Sam,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "I reset my password but I'm still locked out. The reset email link says expired.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-12-05T02:14:49.290Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-05T02:22:07.166Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rf00499ovscf2gyuit",
+   "number": 1023,
+   "subject": "Onboarding call scheduling",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-05T01:26:35.797Z",
+   "firstResponseDueAt": "2026-12-05T05:26:35.797Z",
+   "resolutionDueAt": "2026-12-06T01:26:35.797Z",
+   "firstRespondedAt": "2026-12-05T02:29:56.243Z",
+   "resolvedAt": "2026-12-05T15:01:17.773Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "We'd like to schedule an onboarding session for our new support team next week.",
+   "aiSuggestedReply": "Hi Sam,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We'd like to schedule an onboarding session for our new support team next week.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-12-05T01:26:35.797Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-05T02:29:56.243Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qj001c9ovs753w3o9y",
+   "number": 1005,
+   "subject": "Webhook deliveries failing",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "RESOLVED",
+   "priority": "HIGH",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-04T01:48:03.035Z",
+   "firstResponseDueAt": "2026-12-04T02:48:03.035Z",
+   "resolutionDueAt": "2026-12-04T09:48:03.035Z",
+   "firstRespondedAt": "2026-12-04T03:22:43.431Z",
+   "resolvedAt": "2026-12-04T07:18:49.832Z",
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "MET",
+   "aiSummary": "We stopped receiving webhook events this morning.",
+   "aiSuggestedReply": "Hi Priya,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.75,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We stopped receiving webhook events this morning. Our endpoint logs show nothing arrived.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-04T01:48:03.035Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-04T03:22:43.431Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3t3009x9ovszafgc32y",
+   "number": 1059,
+   "subject": "Onboarding call scheduling",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-12-04T01:33:11.760Z",
+   "firstResponseDueAt": "2026-12-04T05:33:11.760Z",
+   "resolutionDueAt": "2026-12-05T01:33:11.760Z",
+   "firstRespondedAt": "2026-12-04T04:46:29.931Z",
+   "resolvedAt": "2026-12-04T10:23:50.834Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "We'd like to schedule an onboarding session for our new support team next week.",
+   "aiSuggestedReply": "Hi Priya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We'd like to schedule an onboarding session for our new support team next week.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-04T01:33:11.760Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-04T04:46:29.931Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r1002x9ovsprjmggwg",
+   "number": 1015,
+   "subject": "Production API is down",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-03T15:17:50.609Z",
+   "firstResponseDueAt": "2026-12-03T15:32:50.609Z",
+   "resolutionDueAt": "2026-12-03T19:17:50.609Z",
+   "firstRespondedAt": "2026-12-03T15:25:55.435Z",
+   "resolvedAt": "2026-12-03T17:42:03.615Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "URGENT: our production integration is returning 500 errors on every request since 9am.",
+   "aiSuggestedReply": "Hi Tom,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "URGENT: our production integration is returning 500 errors on every request since 9am. We are fully blocked.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-12-03T15:17:50.609Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-03T15:25:55.435Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sb007f9ovszfji1zsk",
+   "number": 1043,
+   "subject": "Enable SSO for our team",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "ACCOUNT",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-02T22:21:21.314Z",
+   "firstResponseDueAt": "2026-12-03T06:21:21.314Z",
+   "resolutionDueAt": "2026-12-05T22:21:21.314Z",
+   "firstRespondedAt": "2026-12-02T23:10:13.476Z",
+   "resolvedAt": "2026-12-05T04:15:46.872Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "How do I set up SSO for our organization?",
+   "aiSuggestedReply": "Hi Sam,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How do I set up SSO for our organization? We use Okta.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-12-02T22:21:21.314Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-02T23:10:13.476Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rs005o9ovsyhhe5wl5",
+   "number": 1032,
+   "subject": "Feature request: CSV export",
+   "customerName": "Priya Nair",
+   "customerEmail": "priya.nair@example.com",
+   "status": "RESOLVED",
+   "priority": "HIGH",
+   "category": "FEATURE_REQUEST",
+   "source": "WEBHOOK",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-01T17:35:47.208Z",
+   "firstResponseDueAt": "2026-12-01T18:35:47.208Z",
+   "resolutionDueAt": "2026-12-02T01:35:47.208Z",
+   "firstRespondedAt": "2026-12-01T18:11:11.938Z",
+   "resolvedAt": "2026-12-01T21:24:26.527Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+   "aiSuggestedReply": "Hi Priya,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+     "author": null,
+     "fromEmail": "priya.nair@example.com",
+     "createdAt": "2026-12-01T17:35:47.208Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Priya,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-01T18:11:11.938Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qd000u9ovs6eech3x4",
+   "number": 1002,
+   "subject": "Invoice shows wrong company name",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "RESOLVED",
+   "priority": "HIGH",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-12-01T15:21:48.933Z",
+   "firstResponseDueAt": "2026-12-01T16:21:48.933Z",
+   "resolutionDueAt": "2026-12-01T23:21:48.933Z",
+   "firstRespondedAt": "2026-12-01T15:54:07.521Z",
+   "resolvedAt": "2026-12-02T01:38:48.192Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "Our latest invoice lists our old company name.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Our latest invoice lists our old company name. Could you reissue it?",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-12-01T15:21:48.933Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-01T15:54:07.521Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3ru005u9ovs3btk3klz",
+   "number": 1033,
+   "subject": "Suggestion for mobile app",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "WEBHOOK",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-12-01T05:10:52.817Z",
+   "firstResponseDueAt": "2026-12-01T13:10:52.817Z",
+   "resolutionDueAt": "2026-12-04T05:10:52.817Z",
+   "firstRespondedAt": "2026-12-01T10:56:37.011Z",
+   "resolvedAt": "2026-12-01T17:34:04.830Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+   "aiSuggestedReply": "Hi Maya,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-12-01T05:10:52.817Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-12-01T10:56:37.011Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rk004u9ovsvko4wi9z",
+   "number": 1027,
+   "subject": "Production API is down",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "TECHNICAL",
+   "source": "MANUAL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-01T03:30:10.870Z",
+   "firstResponseDueAt": "2026-12-01T03:45:10.870Z",
+   "resolutionDueAt": "2026-12-01T07:30:10.870Z",
+   "firstRespondedAt": "2026-12-01T03:42:15.764Z",
+   "resolvedAt": "2026-12-01T04:48:29.811Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "URGENT: our production integration is returning 500 errors on every request since 9am.",
+   "aiSuggestedReply": "Hi Sam,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "URGENT: our production integration is returning 500 errors on every request since 9am. We are fully blocked.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-12-01T03:30:10.870Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-01T03:42:15.764Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sq008x9ovsl7uk5ig7",
+   "number": 1052,
+   "subject": "Dashboard loads very slowly",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "TECHNICAL",
+   "source": "WEBHOOK",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-12-01T01:47:17.644Z",
+   "firstResponseDueAt": "2026-12-01T05:47:17.644Z",
+   "resolutionDueAt": "2026-12-02T01:47:17.644Z",
+   "firstRespondedAt": "2026-12-01T02:31:44.784Z",
+   "resolvedAt": "2026-12-01T07:53:10.062Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "The analytics dashboard takes over a minute to load since yesterday.",
+   "aiSuggestedReply": "Hi Lena,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "The analytics dashboard takes over a minute to load since yesterday.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-12-01T01:47:17.644Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-12-01T02:31:44.784Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3su00999ovs0ljhwt3e",
+   "number": 1054,
+   "subject": "Can't log in after password reset",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "ACCOUNT",
+   "source": "WEBHOOK",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-11-30T00:10:03.299Z",
+   "firstResponseDueAt": "2026-11-30T00:25:03.299Z",
+   "resolutionDueAt": "2026-11-30T04:10:03.299Z",
+   "firstRespondedAt": "2026-11-30T00:30:40.412Z",
+   "resolvedAt": "2026-11-30T01:44:34.584Z",
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "MET",
+   "aiSummary": "I reset my password but I'm still locked out.",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "I reset my password but I'm still locked out. The reset email link says expired.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-11-30T00:10:03.299Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-11-30T00:30:40.412Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3s2006f9ovsm0mw6vj4",
+   "number": 1037,
+   "subject": "Charged twice for my subscription",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "MANUAL",
+   "assignee": null,
+   "createdAt": "2026-11-29T19:33:53.415Z",
+   "firstResponseDueAt": "2026-11-29T23:33:53.415Z",
+   "resolutionDueAt": "2026-11-30T19:33:53.415Z",
+   "firstRespondedAt": "2026-11-30T00:01:43.718Z",
+   "resolvedAt": "2026-11-30T06:46:12.127Z",
+   "firstResponseSla": "BREACHED",
+   "resolutionSla": "MET",
+   "aiSummary": "Hi, I was charged twice this month for the Pro plan.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Hi, I was charged twice this month for the Pro plan. Can you refund the duplicate payment?",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-11-29T19:33:53.415Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-30T00:01:43.718Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r8003l9ovspo4j0rsb",
+   "number": 1019,
+   "subject": "Enable SSO for our team",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "ACCOUNT",
+   "source": "MANUAL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-11-29T08:27:57.896Z",
+   "firstResponseDueAt": "2026-11-29T16:27:57.896Z",
+   "resolutionDueAt": "2026-12-02T08:27:57.896Z",
+   "firstRespondedAt": "2026-11-29T13:44:06.713Z",
+   "resolvedAt": "2026-12-01T17:36:14.028Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "How do I set up SSO for our organization?",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How do I set up SSO for our organization? We use Okta.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-11-29T08:27:57.896Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-11-29T13:44:06.713Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3ri004i9ovsi741g57d",
+   "number": 1025,
+   "subject": "Charged twice for my subscription",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "HIGH",
+   "category": "BILLING",
+   "source": "WEBHOOK",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-11-29T04:39:29.430Z",
+   "firstResponseDueAt": "2026-11-29T05:39:29.430Z",
+   "resolutionDueAt": "2026-11-29T12:39:29.430Z",
+   "firstRespondedAt": "2026-11-29T04:47:01.927Z",
+   "resolvedAt": "2026-11-29T10:33:32.090Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Hi, I was charged twice this month for the Pro plan.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Hi, I was charged twice this month for the Pro plan. Can you refund the duplicate payment?",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-11-29T04:39:29.430Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-11-29T04:47:01.927Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r300339ovst3txuau1",
+   "number": 1016,
+   "subject": "Dashboard loads very slowly",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-11-28T18:26:49.564Z",
+   "firstResponseDueAt": "2026-11-28T22:26:49.564Z",
+   "resolutionDueAt": "2026-11-29T18:26:49.564Z",
+   "firstRespondedAt": "2026-11-28T19:02:48.552Z",
+   "resolvedAt": "2026-11-28T21:42:44.529Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "The analytics dashboard takes over a minute to load since yesterday.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "The analytics dashboard takes over a minute to load since yesterday.",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-11-28T18:26:49.564Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-28T19:02:48.552Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3so008r9ovsux2v2q6c",
+   "number": 1051,
+   "subject": "Production API is down",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-11-28T04:32:15.812Z",
+   "firstResponseDueAt": "2026-11-28T08:32:15.812Z",
+   "resolutionDueAt": "2026-11-29T04:32:15.812Z",
+   "firstRespondedAt": "2026-11-28T06:13:28.124Z",
+   "resolvedAt": "2026-11-29T03:15:10.884Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "URGENT: our production integration is returning 500 errors on every request since 9am.",
+   "aiSuggestedReply": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "URGENT: our production integration is returning 500 errors on every request since 9am. We are fully blocked.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-11-28T04:32:15.812Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-28T06:13:28.124Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3si00839ovsnqszeryr",
+   "number": 1047,
+   "subject": "Onboarding call scheduling",
+   "customerName": "Tom Okafor",
+   "customerEmail": "tom.okafor@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "OTHER",
+   "source": "MANUAL",
+   "assignee": null,
+   "createdAt": "2026-11-27T18:31:18.126Z",
+   "firstResponseDueAt": "2026-11-27T22:31:18.126Z",
+   "resolutionDueAt": "2026-11-28T18:31:18.126Z",
+   "firstRespondedAt": "2026-11-27T21:51:21.614Z",
+   "resolvedAt": "2026-11-28T13:28:46.008Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "We'd like to schedule an onboarding session for our new support team next week.",
+   "aiSuggestedReply": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We'd like to schedule an onboarding session for our new support team next week.",
+     "author": null,
+     "fromEmail": "tom.okafor@example.com",
+     "createdAt": "2026-11-27T18:31:18.126Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Tom,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-27T21:51:21.614Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sd007l9ovshiddi7h5",
+   "number": 1044,
+   "subject": "Feature request: CSV export",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-11-27T16:01:33.878Z",
+   "firstResponseDueAt": "2026-11-28T00:01:33.878Z",
+   "resolutionDueAt": "2026-11-30T16:01:33.878Z",
+   "firstRespondedAt": "2026-11-27T20:07:12.265Z",
+   "resolvedAt": "2026-12-01T21:07:27.393Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "BREACHED",
+   "aiSummary": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+   "aiSuggestedReply": "Hi Lena,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-11-27T16:01:33.878Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-11-27T20:07:12.265Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qq00209ovsmulwh1lt",
+   "number": 1009,
+   "subject": "Suggestion for mobile app",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-11-27T11:32:51.358Z",
+   "firstResponseDueAt": "2026-11-27T19:32:51.358Z",
+   "resolutionDueAt": "2026-11-30T11:32:51.358Z",
+   "firstRespondedAt": "2026-11-27T16:58:39.475Z",
+   "resolvedAt": "2026-11-28T00:28:42.419Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+   "aiSuggestedReply": "Hi Sam,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-11-27T11:32:51.358Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-11-27T16:58:39.475Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3se007r9ovs4864v0wh",
+   "number": 1045,
+   "subject": "Suggestion for mobile app",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "URGENT",
+   "category": "FEATURE_REQUEST",
+   "source": "MANUAL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-11-26T19:49:48.191Z",
+   "firstResponseDueAt": "2026-11-26T20:04:48.191Z",
+   "resolutionDueAt": "2026-11-26T23:49:48.191Z",
+   "firstRespondedAt": "2026-11-26T19:51:06.021Z",
+   "resolvedAt": "2026-11-26T21:54:46.017Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+   "aiSuggestedReply": "Hi Sam,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-11-26T19:49:48.191Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-26T19:51:06.021Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3s800739ovszsxl856z",
+   "number": 1041,
+   "subject": "Webhook deliveries failing",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "TECHNICAL",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-11-25T23:01:22.722Z",
+   "firstResponseDueAt": "2026-11-26T07:01:22.722Z",
+   "resolutionDueAt": "2026-11-28T23:01:22.722Z",
+   "firstRespondedAt": "2026-11-26T03:44:17.820Z",
+   "resolvedAt": "2026-11-28T18:08:24.974Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "We stopped receiving webhook events this morning.",
+   "aiSuggestedReply": "Hi Maya,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.75,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "We stopped receiving webhook events this morning. Our endpoint logs show nothing arrived.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-11-25T23:01:22.722Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nSorry for the trouble. To help us reproduce this, could you share the steps you took, any error message you saw, and roughly when it happened? We're investigating and will keep you posted.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-26T03:44:17.820Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3qo001u9ovsy38el1mc",
+   "number": 1008,
+   "subject": "Feature request: CSV export",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "MANUAL",
+   "assignee": null,
+   "createdAt": "2026-11-25T18:09:09.340Z",
+   "firstResponseDueAt": "2026-11-26T02:09:09.340Z",
+   "resolutionDueAt": "2026-11-28T18:09:09.340Z",
+   "firstRespondedAt": "2026-11-25T21:25:51.873Z",
+   "resolvedAt": "2026-11-27T19:53:26.106Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+   "aiSuggestedReply": "Hi Lena,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-11-25T18:09:09.340Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-25T21:25:51.873Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3s3006l9ovs64ld4nn9",
+   "number": 1038,
+   "subject": "Invoice shows wrong company name",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "BILLING",
+   "source": "WEBHOOK",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-11-25T00:56:04.142Z",
+   "firstResponseDueAt": "2026-11-25T08:56:04.142Z",
+   "resolutionDueAt": "2026-11-28T00:56:04.142Z",
+   "firstRespondedAt": "2026-11-25T06:15:48.736Z",
+   "resolvedAt": "2026-11-25T16:23:47.164Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Our latest invoice lists our old company name.",
+   "aiSuggestedReply": "Hi Sam,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Our latest invoice lists our old company name. Could you reissue it?",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-11-25T00:56:04.142Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-25T06:15:48.736Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sv009f9ovs0vba8xeo",
+   "number": 1055,
+   "subject": "Enable SSO for our team",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "ACCOUNT",
+   "source": "WEBHOOK",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-11-24T23:43:47.087Z",
+   "firstResponseDueAt": "2026-11-25T07:43:47.087Z",
+   "resolutionDueAt": "2026-11-27T23:43:47.087Z",
+   "firstRespondedAt": "2026-11-25T03:53:38.244Z",
+   "resolvedAt": "2026-11-26T19:03:41.762Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "How do I set up SSO for our organization?",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How do I set up SSO for our organization? We use Okta.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-11-24T23:43:47.087Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for contacting us about your account. For security, we may need to verify a few details before making changes. In the meantime, you can use the \"Forgot password\" link on the sign-in page to reset your password.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-25T03:53:38.244Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3sn008l9ovsd991tuag",
+   "number": 1050,
+   "subject": "Invoice shows wrong company name",
+   "customerName": "Jordan Patel",
+   "customerEmail": "jordan.patel@example.com",
+   "status": "RESOLVED",
+   "priority": "MEDIUM",
+   "category": "BILLING",
+   "source": "EMAIL",
+   "assignee": "Adam Admin",
+   "createdAt": "2026-11-24T23:43:47.087Z",
+   "firstResponseDueAt": "2026-11-25T03:43:47.087Z",
+   "resolutionDueAt": "2026-11-25T23:43:47.087Z",
+   "firstRespondedAt": "2026-11-24T23:46:47.087Z",
+   "resolvedAt": "2026-11-25T02:27:24.637Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Our latest invoice lists our old company name.",
+   "aiSuggestedReply": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Our latest invoice lists our old company name. Could you reissue it?",
+     "author": null,
+     "fromEmail": "jordan.patel@example.com",
+     "createdAt": "2026-11-24T23:43:47.087Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Jordan,\n\nThanks for reaching out about your billing. I'm looking into the charges on your account now and will follow up with what I find, including any correction if one is needed.\n\nBest,\nSupport Team",
+     "author": "Adam Admin",
+     "fromEmail": null,
+     "createdAt": "2026-11-24T23:46:47.087Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rd00439ovseitscgr2",
+   "number": 1022,
+   "subject": "Question about data retention",
+   "customerName": "Maya Chen",
+   "customerEmail": "maya.chen@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "OTHER",
+   "source": "EMAIL",
+   "assignee": "Leo Agent",
+   "createdAt": "2026-11-24T23:43:47.087Z",
+   "firstResponseDueAt": "2026-11-25T07:43:47.087Z",
+   "resolutionDueAt": "2026-11-27T23:43:47.087Z",
+   "firstRespondedAt": "2026-11-25T05:09:08.671Z",
+   "resolvedAt": "2026-11-26T23:42:38.836Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "How long do you keep deleted tickets?",
+   "aiSuggestedReply": "Hi Maya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.3,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "How long do you keep deleted tickets? We need this for our compliance review.",
+     "author": null,
+     "fromEmail": "maya.chen@example.com",
+     "createdAt": "2026-11-24T23:43:47.087Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Maya,\n\nThanks for getting in touch. We've received your message and a member of our team will get back to you shortly.\n\nBest,\nSupport Team",
+     "author": "Leo Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-25T05:09:08.671Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3rb003x9ovs8p4k94xq",
+   "number": 1021,
+   "subject": "Suggestion for mobile app",
+   "customerName": "Sam Rivera",
+   "customerEmail": "sam.rivera@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "EMAIL",
+   "assignee": "Ava Agent",
+   "createdAt": "2026-11-24T23:43:47.087Z",
+   "firstResponseDueAt": "2026-11-25T07:43:47.087Z",
+   "resolutionDueAt": "2026-11-27T23:43:47.087Z",
+   "firstRespondedAt": "2026-11-25T05:45:29.954Z",
+   "resolvedAt": "2026-11-27T02:13:38.547Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+   "aiSuggestedReply": "Hi Sam,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "Please add push notifications to the mobile app when a ticket is assigned to me.",
+     "author": null,
+     "fromEmail": "sam.rivera@example.com",
+     "createdAt": "2026-11-24T23:43:47.087Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Sam,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-25T05:45:29.954Z"
+    }
+   ]
+  },
+  {
+   "id": "cmxfad3r9003r9ovsctum3pa2",
+   "number": 1020,
+   "subject": "Feature request: CSV export",
+   "customerName": "Lena Fischer",
+   "customerEmail": "lena.fischer@example.com",
+   "status": "RESOLVED",
+   "priority": "LOW",
+   "category": "FEATURE_REQUEST",
+   "source": "EMAIL",
+   "assignee": null,
+   "createdAt": "2026-11-24T23:43:47.087Z",
+   "firstResponseDueAt": "2026-11-25T07:43:47.087Z",
+   "resolutionDueAt": "2026-11-27T23:43:47.087Z",
+   "firstRespondedAt": "2026-11-25T06:07:47.818Z",
+   "resolvedAt": "2026-11-26T03:05:05.370Z",
+   "firstResponseSla": "MET",
+   "resolutionSla": "MET",
+   "aiSummary": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+   "aiSuggestedReply": "Hi Lena,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+   "aiConfidence": 0.85,
+   "aiProvider": "RULES",
+   "messages": [
+    {
+     "kind": "CUSTOMER_MESSAGE",
+     "body": "It would be great if we could export the ticket list as CSV for our weekly ops review.",
+     "author": null,
+     "fromEmail": "lena.fischer@example.com",
+     "createdAt": "2026-11-24T23:43:47.087Z"
+    },
+    {
+     "kind": "AGENT_REPLY",
+     "body": "Hi Lena,\n\nThank you for the suggestion! I've shared it with our product team. We can't promise a timeline, but customer feedback like yours directly shapes what we build next.\n\nBest,\nSupport Team",
+     "author": "Ava Agent",
+     "fromEmail": null,
+     "createdAt": "2026-11-25T06:07:47.818Z"
+    }
+   ]
+  }
+ ]
+}
