@@ -10,8 +10,11 @@ FROM node:22-alpine AS builder
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-# DATABASE_URL is only needed at runtime; prisma generate doesn't connect.
-ENV NEXT_TELEMETRY_DISABLED=1
+# prisma.config.ts requires DATABASE_URL to be present, but neither
+# `prisma generate` nor `next build` connects to the database. Use a
+# placeholder at build time; the real URL is provided at runtime.
+ENV NEXT_TELEMETRY_DISABLED=1 \
+    DATABASE_URL=postgresql://build:build@localhost:5432/build
 RUN npx prisma generate && npm run build
 
 FROM node:22-alpine AS runner
