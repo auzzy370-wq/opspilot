@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpsPilot — live demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo">OP</span> OpsPilot</div>
+      <nav>
+        <button data-view="dashboard" class="active">Dashboard</button>
+        <button data-view="tickets">Tickets</button>
+        <button data-view="triage">Try AI triage</button>
+      </nav>
+      <div class="side-note">
+        <strong>Static demo</strong>
+        Read-only snapshot of seeded demo data. The full app (auth, API, worker, Postgres) runs locally with Docker.
+        <a href="https://github.com/auzzy370-wq/opspilot">View source on GitHub →</a>
+      </div>
+    </aside>
+    <main>
+      <div class="banner">Demo mode: data is a snapshot and changes aren&apos;t saved. Triage below runs the same keyword rules engine as the server.</div>
+      <section id="dashboard" class="view"></section>
+      <section id="tickets" class="view hidden"></section>
+      <section id="ticket" class="view hidden"></section>
+      <section id="triage" class="view hidden"></section>
+    </main>
+  </div>
+  <script src="triage-rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
